@@ -1,0 +1,95 @@
+POST http://localhost:3001/huesped
+Content-Type: application/json
+
+{"nombre":"Martin", "apellido":"Resnicoff","documento":"22.302.711"}
+###
+DELETE  http://localhost:3001/activities?name=hola
+###
+POST http://localhost:3001/reserva
+Content-Type: application/json
+
+{
+  "fechaInicio": "2025-08-10",
+  "fechaFin": "2025-08-15",
+  "cantidadHuespedes": 2,
+  "TipoHabitación": "Doble",
+  "dnis": ["22.302.711", "22.302.712"]
+}
+
+###
+POST http://localhost:3001/huesped
+Content-Type: application/json
+
+{
+  "documento": "22.302.711",
+  "nombre": "Juan",
+  "apellido": "Pérez"
+}
+###
+POST http://localhost:3001/huesped
+Content-Type: application/json
+
+{
+  "documento": "22.302.712",
+  "nombre": "María",
+  "apellido": "Gómez"
+}
+###
+POST http://localhost:3001/reserva
+Content-Type: application/json
+
+{
+  "fechaInicio": "2025-07-10",
+  "fechaFin": "2025-07-15",
+  "cantidadHuespedes": 2,
+  "TipoHabitación": "Doble",
+  "dnis": ["22.302.711", "22.302.712"]
+}
+
+###
+
+# Crear Habitación 1
+POST http://localhost:3001/habitacion
+Content-Type: application/json
+
+{
+  "tipo_habitacion": "Simple",
+  "numero_habitacion": "101",
+  "descripcion": "Habitación simple con vista al jardín"
+}
+
+###
+
+# Crear Habitación 2
+POST http://localhost:3001/habitacion
+Content-Type: application/json
+
+{
+  "tipo_habitacion": "Doble",
+  "numero_habitacion": "102",
+  "descripcion": "Habitación doble con cama king"
+}
+
+###
+
+# Crear Habitación 3
+POST http://localhost:3001/habitacion
+Content-Type: application/json
+
+{
+  "tipo_habitacion": "Simple",
+  "numero_habitacion": "103",
+  "descripcion": null
+}
+
+###
+
+# Crear Habitación 4
+POST http://localhost:3001/habitacion
+Content-Type: application/json
+
+{
+  "tipo_habitacion": "Doble",
+  "numero_habitacion": null,
+  "descripcion": "Habitación doble sin número asignado"
+}

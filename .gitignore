@@ -1,0 +1,111 @@
+# Archivos y directorios del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de editores de texto e IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.sublime-workspace
+*.sublime-project
+
+# Archivos de compilación y caché
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.class
+*.jar
+*.war
+*.ear
+*.bak
+*.tmp
+
+# Directorios de dependencias
+node_modules/
+vendor/
+bower_components/
+dist/
+build/
+out/
+
+# Archivos de entorno y configuración sensible
+.env
+.env.local
+.env.*.local
+*.env
+config/secrets/
+*.key
+*.pem
+*.crt
+
+# Archivos de logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de caché
+*.cache
+.cache/
+*.min.cache
+*.sass-cache
+*.scss-cache
+
+# Directorios de pruebas y cobertura
+coverage/
+*.lcov
+test-results/
+junit.xml
+
+# Archivos generados por herramientas de empaquetado
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Archivos de base de datos local
+*.sql
+*.sqlite
+*.db
+
+# Directorios de entornos virtuales (Python)
+venv/
+env/
+.venv/
+ENV/
+
+# Archivos de configuración de herramientas específicas
+package-lock.json  # Opcional, incluir si usas npm y prefieres yarn.lock
+yarn.lock          # Opcional, incluir si usas yarn y prefieres package-lock.json
+*.tfstate          # Terraform
+*.tfstate.backup
+.gradle/           # Gradle
+target/            # Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Otros
+*.swp
+*.swo
+*~
+
+# Directorios de salida de aplicaciones
+public/build/
+public/dist/
+tmp/
+temp/
